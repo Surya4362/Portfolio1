@@ -58,4 +58,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 document.querySelectorAll("[data-n]").forEach(e=>io.observe(e));
 const x=bg.getContext("2d"),D=Array.from({length:60},()=>[Math.random(),Math.random(),Math.random()+.3]);
 (function f(){bg.width=innerWidth;bg.height=innerHeight;D.forEach(d=>{if(!still)d[1]=(d[1]-d[2]*.0006+1)%1;x.fillStyle=`rgba(167,139,250,${d[2]*.4})`;x.beginPath();x.arc(d[0]*bg.width,d[1]*bg.height,d[2]*2.4,0,7);x.fill()});if(!still)requestAnimationFrame(f)})();
-</script></body></html>
+</script>
+<script>document.querySelector(".me").src="me.png";</script>
+</body></html>
